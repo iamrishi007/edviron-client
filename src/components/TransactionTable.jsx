@@ -6,7 +6,7 @@ export default function TransactionTable({ transactions }) {
   const [sortOrder, setSortOrder] = useState("asc");
   const [currentPage, setCurrentPage] = useState(1);
   const [searchTerm, setSearchTerm] = useState("");
-  const rowsPerPage = 10;
+  const rowsPerPage = 5;
 
   const handleSort = (field) => {
     const order = sortField === field && sortOrder === "asc" ? "desc" : "asc";
